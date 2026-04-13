@@ -1895,7 +1895,7 @@ async def admin_withdrawals_handler(
     text = (
         "🔎 *Withdrawal Review*\n\n"
         f"• Request ID: `{wid}`\n"
-        f"• User: {full_name} \(@{username}\)\n"
+        f"• User: {full_name} (@{username})\n"
         f"• Source: {source}\n"
         f"• Coins: {float(w.get('coin_amount') or 0):.2f}\n"
         f"• TON: `{float(w.get('amount') or 0):.6f}`\n"
