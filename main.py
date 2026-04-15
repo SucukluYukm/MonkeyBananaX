@@ -57,7 +57,7 @@ db = Database()
 # Configuration
 # ═══════════════════════════════════════════════════════════════════════════════
 
-DEFAULT_BOT_TOKEN = "8692318590:AAEO_YBQQuypKOxs8ys1YIhJOeHDzSe07oY"
+DEFAULT_BOT_TOKEN = "8219499538:AAGoALPN5H5KiE4xpNVY40XaMG5RVlCnxkM"
 
 TOKEN: str = (
     os.getenv("MONKEY_BOT_TOKEN", "").strip()
